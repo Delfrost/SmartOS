@@ -1,0 +1,52 @@
+[
+    {
+        "Test Name":"Test 1 (easy)",
+        "Description":"run notepad",
+        "Status":"PASS",
+        "Latency (ms)":"7.00",
+        "Actual Intent":"open_app",
+        "Expected Intent":"open_app",
+        "Actual Entity":"notepad",
+        "Expected Entity":"notepad"
+    },
+    {
+        "Test Name":"Test 2 (easy)",
+        "Description":"launch calculator",
+        "Status":"PASS",
+        "Latency (ms)":"5.00",
+        "Actual Intent":"open_app",
+        "Expected Intent":"open_app",
+        "Actual Entity":"calculator",
+        "Expected Entity":"calculator"
+    },
+    {
+        "Test Name":"Test 3 (medium)",
+        "Description":"make a new file called weekly_report.docx",
+        "Status":"PASS",
+        "Latency (ms)":"6.00",
+        "Actual Intent":"create_file",
+        "Expected Intent":"create_file",
+        "Actual Entity":"weekly_report.docx",
+        "Expected Entity":"weekly_report.docx"
+    },
+    {
+        "Test Name":"Test 4 (medium)",
+        "Description":"write a document named project_plan.txt",
+        "Status":"PASS",
+        "Latency (ms)":"5.99",
+        "Actual Intent":"create_file",
+        "Expected Intent":"create_file",
+        "Actual Entity":"project_plan.txt",
+        "Expected Entity":"project_plan.txt"
+    },
+    {
+        "Test Name":"Test 5 (hard)",
+        "Description":"Hey SmartOS could you please open the cmd application for me",
+        "Status":"PASS",
+        "Latency (ms)":"8.00",
+        "Actual Intent":"open_app",
+        "Expected Intent":"open_app",
+        "Actual Entity":"cmd",
+        "Expected Entity":"cmd"
+    }
+]

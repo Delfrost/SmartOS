@@ -1,0 +1,32 @@
+[
+  {
+    "tier": "easy",
+    "command": "run notepad",
+    "expected_intent": "open_app",
+    "expected_entity": "notepad"
+  },
+  {
+    "tier": "easy",
+    "command": "launch calculator",
+    "expected_intent": "open_app",
+    "expected_entity": "calculator"
+  },
+  {
+    "tier": "medium",
+    "command": "make a new file called weekly_report.docx",
+    "expected_intent": "create_file",
+    "expected_entity": "weekly_report.docx"
+  },
+  {
+    "tier": "medium",
+    "command": "write a document named project_plan.txt",
+    "expected_intent": "create_file",
+    "expected_entity": "project_plan.txt"
+  },
+  {
+    "tier": "hard",
+    "command": "Hey SmartOS could you please open the cmd application for me",
+    "expected_intent": "open_app",
+    "expected_entity": "cmd"
+  }
+]

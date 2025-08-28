@@ -1,0 +1,16 @@
+# For Voice Input/Output
+SpeechRecognition
+PyAudio            # A dependency for SpeechRecognition to access the microphone
+pyttsx3            # For text-to-speech feedback from the assistant
+
+# [cite_start]For Natural Language Understanding (NLU) [cite: 43]
+spacy              # For parsing commands to understand intent and entities
+
+# [cite_start]For Desktop Automation and System Control [cite: 25]
+pyautogui          # To control the mouse and keyboard for GUI automation
+selenium           # For headless browser automation [cite: 44]
+
+# [cite_start]For Evaluation and Logging [cite: 50, 82]
+pytest             # To run the evaluation test suite
+pandas             # To create and manage data for logging
+openpyxl           # Required by pandas to write to .xlsx Excel files
